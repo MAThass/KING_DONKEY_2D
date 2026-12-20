@@ -416,3 +416,6 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# SDL2 libraries are needed to build the project
+!SDL2-2.0.10/lib/x86/
